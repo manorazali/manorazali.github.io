@@ -91,6 +91,11 @@
   .shot-bar i{width:10px;height:10px;border-radius:50%;background:var(--line);display:block}
   .shot img{display:block;width:100%;height:auto}
   .shot-note{font-size:12.5px;color:var(--faint);margin-top:10px;text-align:center}
+  .demo{margin-top:56px;max-width:860px;margin-inline:auto;text-align:center}
+  .demo h3{font-family:'Fraunces',serif;font-size:26px;letter-spacing:-.4px;margin-bottom:8px}
+  .demo p{color:var(--muted);margin-bottom:20px}
+  .video{position:relative;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--soft);box-shadow:0 18px 50px #14213d1a}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 
   /* other projects */
   .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
@@ -199,6 +204,7 @@
           <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Automated tests</span><span>Print-ready</span></div>
           <div class="actions">
             <a class="btn primary" href="quotekit/">Try the live demo</a>
+            <a class="btn quiet" href="#demo">▶ Watch the demo</a>
             <a class="btn quiet" href="https://github.com/manorazali/manorazali.github.io/tree/main/quotekit" target="_blank" rel="noopener">View the code ↗</a>
           </div>
         </div>
@@ -208,6 +214,14 @@
             <img src="quotekit/preview.png" width="1280" height="860" loading="lazy" alt="QuoteKit editor: a form on the left and a live preview of the quotation on the right, shown with sample data">
           </a>
           <p class="shot-note">Screenshot uses sample data.</p>
+        </div>
+      </div>
+
+      <div class="demo" id="demo">
+        <h3>Watch the demo</h3>
+        <p>A quick walkthrough: create a quotation, turn it into an invoice and track the payment.</p>
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/DR1CGdA4H6U" title="I Built a Free Quotation &amp; Invoice Maker for Small Businesses (QuoteKit)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
       </div>
     </section>
