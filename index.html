@@ -89,6 +89,8 @@
   .tags{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 4px}
   .tags span{font-size:12.5px;padding:3px 11px;border:1px solid var(--line);border-radius:999px;color:var(--muted);background:var(--surface)}
   .feature .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .feature .cloud-note{font-size:13.5px;line-height:1.6;color:var(--faint);margin-top:14px;max-width:34em}
+  .feature .cloud-note strong{color:var(--muted);font-weight:600}
   .shot{display:block;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface);box-shadow:0 18px 50px #14213d1a;transition:transform .2s}
   .shot:hover{transform:translateY(-3px)}
   .shot-bar{display:flex;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--soft)}
@@ -216,9 +218,11 @@
           <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span data-i18n="tagTests">Ujian automatik</span><span data-i18n="tagPrint">Sedia dicetak</span></div>
           <div class="actions">
             <a class="btn primary" href="quotekit/" data-i18n="qkTry">Cuba demo</a>
+            <a class="btn" href="https://quotekit-cloud.onrender.com/" target="_blank" rel="noopener" data-i18n="qkCloud">QuoteKit Cloud (beta) ↗</a>
             <a class="btn quiet" href="#demo" data-i18n="qkWatch">▶ Tonton video</a>
             <a class="btn quiet" href="https://github.com/manorazali/manorazali.github.io/tree/main/quotekit" target="_blank" rel="noopener" data-i18n="qkCode">Lihat kod ↗</a>
           </div>
+          <p class="cloud-note" data-i18n="cloudNote"><strong>Demo biasa</strong> tak perlu daftar dan data disimpan dalam pelayar anda sahaja. <strong>QuoteKit Cloud (beta)</strong> simpan dokumen dalam akaun anda dan boleh digunakan di mana-mana peranti. Perlu daftar atau log masuk, dan muat pertama mungkin ambil masa sehingga seminit. Ini versi percubaan untuk dicuba.</p>
         </div>
         <div>
           <a class="shot" href="quotekit/" aria-label="QuoteKit demo">
@@ -352,7 +356,8 @@
     qkH4b: 'Built with care',
     qkList2: '<li>Money is calculated in whole sen, so totals never show rounding errors</li><li>Automated tests check the calculations and the backup import</li><li>Works on phone and desktop, in light and dark mode</li>',
     tagTests: 'Automated tests', tagPrint: 'Print-ready',
-    qkTry: 'Try the live demo', qkWatch: '▶ Watch the video', qkCode: 'View the code ↗',
+    qkTry: 'Try the live demo', qkCloud: 'QuoteKit Cloud (beta) ↗', qkWatch: '▶ Watch the video', qkCode: 'View the code ↗',
+    cloudNote: '<strong>The standard demo</strong> needs no sign-up and keeps data in your browser only. <strong>QuoteKit Cloud (beta)</strong> saves your documents in your account and works on any device. It needs sign-up or log-in, and the first load can take up to a minute. This is a trial version, meant for trying out.',
     shotNote: 'Screenshot uses sample data.',
     demoH: 'Watch the demo',
     demoP: 'A quick walkthrough: create a quotation, turn it into an invoice and track the payment.',
