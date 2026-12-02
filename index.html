@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Muhd Nur Aiman — Laman web & tool untuk bisnes kecil</title>
-<meta name="description" content="Programmer C# / .NET dan freelance vibecoder. Saya bina laman web dan tool ringkas untuk SME. Landing page dari RM 500. Cuba QuoteKit: pembuat sebut harga dan invois percuma.">
+<meta name="description" content="Programmer C# / .NET dan freelance vibecoder. Saya bina laman web dan tool untuk bisnes kecil. Landing page dari RM 500. Cuba QuoteKit, pembuat sebut harga dan invois percuma.">
 <meta name="author" content="Muhd Nur Aiman Bin Rahsid">
 <meta name="theme-color" content="#eef3fb">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://manorazali.github.io/">
 <meta property="og:title" content="Muhd Nur Aiman — Laman web & tool untuk bisnes kecil">
-<meta property="og:description" content="Laman web dan tool ringkas untuk SME. Landing page dari RM 500, tool custom dari RM 1,500. WhatsApp untuk mula.">
+<meta property="og:description" content="Laman web dan tool untuk bisnes kecil. Landing page dari RM 500, tool khas dari RM 1,500. Mesej di WhatsApp untuk mula.">
 <meta property="og:image" content="https://manorazali.github.io/quotekit/preview.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%232563eb'/%3E%3C/svg%3E">
@@ -22,14 +22,12 @@
     color-scheme:light;
     --bg:#eef3fb; --surface:#fafcff; --ink:#14213d; --muted:#52617d; --faint:#6b7b97;
     --line:#d6e0f0; --soft:#e2ebfa; --accent:#2563eb; --accent-ink:#fff; --accent-soft:#dbe7fd;
-    --wa:#1f9d55; --wa-ink:#fff;
   }
   @media (prefers-color-scheme: dark){
     :root{
       color-scheme:dark;
       --bg:#0d1424; --surface:#141d33; --ink:#e6edf8; --muted:#aebad1; --faint:#8fa0bd;
       --line:#24304d; --soft:#1a2644; --accent:#5b9bff; --accent-ink:#0d1424; --accent-soft:#1d3a6b;
-      --wa:#2fbf6b; --wa-ink:#0d1424;
     }
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -49,8 +47,8 @@
   .nav ul{display:flex;gap:6px;list-style:none;margin-left:auto}
   .nav li a{display:block;padding:8px 12px;border-radius:9px;text-decoration:none;font-size:14.5px;color:var(--muted);font-weight:500}
   .nav li a:hover{background:var(--soft);color:var(--ink)}
-  .nav .cta-link{background:var(--wa);color:var(--wa-ink);font-weight:600}
-  .nav .cta-link:hover{background:var(--wa);color:var(--wa-ink);filter:brightness(1.08)}
+  .nav .cta-link{background:var(--accent);color:var(--accent-ink);font-weight:600}
+  .nav .cta-link:hover{background:var(--accent);color:var(--accent-ink);filter:brightness(1.08)}
   .lang{font:600 13px/1 'Inter',system-ui,sans-serif;letter-spacing:.8px;padding:9px 11px;border-radius:9px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
   .lang:hover{border-color:var(--accent)}
 
@@ -58,7 +56,7 @@
   .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;padding:13px 22px;border-radius:12px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;font-family:inherit;transition:transform .15s}
   .btn:hover{transform:translateY(-2px)}
   .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-  .btn.wa{background:var(--wa);border-color:var(--wa);color:var(--wa-ink)}
+  .btn.wa{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
   .btn.quiet{border-color:var(--line);background:var(--surface);font-weight:500}
   .btn.sm{padding:9px 16px;font-size:14px}
   .btn svg{width:18px;height:18px;flex:none}
@@ -108,7 +106,7 @@
   .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px}
   .card h3{font-size:18px;letter-spacing:-.2px}
   .card p{color:var(--muted);font-size:15px;flex:1}
-  .price{font-family:'Fraunces',serif;font-size:30px;font-weight:600;letter-spacing:-.6px;line-height:1.1}
+  .card .price{font-family:'Fraunces',serif;font-size:30px;font-weight:600;letter-spacing:-.6px;line-height:1.1;color:var(--ink);flex:none}
   .price small{display:block;font-family:'Inter',system-ui,sans-serif;font-size:13px;font-weight:500;letter-spacing:0;color:var(--faint);margin-bottom:2px}
   .card.offer{border:2px solid var(--accent);background:var(--accent-soft)}
   .card.offer p{color:var(--ink)}
@@ -141,7 +139,7 @@
   .contact h2{margin-bottom:10px}
   .contact p{max-width:34em;margin:0 auto 24px;opacity:.85}
   .contact .btn{border-color:var(--bg);color:var(--bg)}
-  .contact .btn.wa{background:var(--wa);border-color:var(--wa);color:var(--wa-ink)}
+  .contact .btn.wa{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
   .contact .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
   .contact .mail{margin-top:20px;font-size:15px;opacity:.9;word-break:break-all}
   footer{padding:36px 0 56px;color:var(--faint);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
@@ -157,7 +155,7 @@
 </style>
 </head>
 <body>
-<a class="skip" href="#work" data-i18n="skip">Langkau ke projek</a>
+<a class="skip" href="#work" data-i18n="skip">Terus ke projek</a>
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
@@ -166,7 +164,7 @@
       <li><a href="#work" data-i18n="nav1">Projek</a></li>
       <li><a href="#pricing" data-i18n="nav2">Harga</a></li>
       <li><a href="#process" data-i18n="nav3">Cara kerja</a></li>
-      <li><a href="#about" data-i18n="nav4">Tentang</a></li>
+      <li><a href="#about" data-i18n="nav4">Tentang saya</a></li>
       <li><a class="cta-link" data-wa href="https://wa.me/60138017397" target="_blank" rel="noopener">WhatsApp</a></li>
     </ul>
     <button class="lang" type="button" id="lang" aria-label="Switch to English">EN</button>
@@ -177,45 +175,45 @@
   <div class="wrap">
 
     <header class="hero">
-      <p class="eyebrow" data-i18n="eyebrow">Programmer C# / .NET · Web untuk bisnes kecil</p>
-      <h1 data-i18n="h1">Laman web dan tool ringkas yang memudahkan bisnes anda.</h1>
-      <p class="lede" data-i18n="lede">Saya <strong>Muhd Nur Aiman</strong>. Saya bina laman web dan tool khas untuk SME. Cepat siap dengan bantuan AI, dan setiap butiran saya uji sendiri.</p>
+      <p class="eyebrow" data-i18n="eyebrow">Programmer C# / .NET · Laman web untuk bisnes kecil</p>
+      <h1 data-i18n="h1">Laman web dan tool ringkas, supaya bisnes anda lebih mudah diurus.</h1>
+      <p class="lede" data-i18n="lede">Saya <strong>Aiman</strong>. Saya bina laman web dan tool untuk bisnes kecil. Siap cepat dengan bantuan AI, dan saya semak serta uji sendiri setiap bahagian.</p>
       <div class="cta">
-        <a class="btn wa" data-wa href="https://wa.me/60138017397" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span data-i18n="ctaWa">WhatsApp saya</span></a>
+        <a class="btn wa" data-wa href="https://wa.me/60138017397" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span data-i18n="ctaWa">Chat di WhatsApp</span></a>
         <a class="btn" href="#pricing" data-i18n="ctaPrice">Lihat harga</a>
       </div>
       <ul class="proof" data-i18n="proof">
         <li>Landing page dari RM 500</li>
-        <li>Demo boleh cuba tanpa daftar</li>
-        <li>Kod terbuka di GitHub</li>
+        <li>Cuba demo tanpa perlu daftar</li>
+        <li>Kod boleh dilihat di GitHub</li>
       </ul>
     </header>
 
     <section id="work" aria-labelledby="work-h">
       <p class="label" data-i18n="workLabel">Projek utama</p>
-      <h2 id="work-h" data-i18n="workH">Tool sebenar, bukan sekadar laman cantik</h2>
-      <p class="intro" data-i18n="workIntro">Ramai bisnes kecil masih buat sebut harga dan invois dalam Word atau Excel. Saya bina QuoteKit untuk tunjuk macam mana satu tool ringkas boleh gantikan semua itu, dari sebut harga pertama sampai invois dibayar.</p>
+      <h2 id="work-h" data-i18n="workH">Tool yang betul-betul berfungsi, bukan sekadar laman cantik</h2>
+      <p class="intro" data-i18n="workIntro">Ramai pemilik bisnes kecil masih buat sebut harga dan invois guna Word atau Excel. Saya bina QuoteKit untuk tunjuk bagaimana satu tool yang mudah boleh ganti semua itu, daripada sebut harga pertama sampailah invois dibayar.</p>
 
       <div class="feature">
         <div>
-          <span class="badge" data-i18n="badge">MVP · ringkas dan berguna</span>
+          <span class="badge" data-i18n="badge">MVP · mudah dan berguna</span>
           <h3 data-i18n="qkH">QuoteKit: sebut harga dan invois untuk bisnes kecil</h3>
-          <p data-i18n="qkP">Buat sebut harga, hantar, tukar jadi invois dan jejak bayaran, semua di satu tempat.</p>
-          <h4 data-i18n="qkH4a">Apa yang ia buat</h4>
+          <p data-i18n="qkP">Buat sebut harga, hantar kepada pelanggan, tukar jadi invois dan pantau bayaran, semua di satu tempat.</p>
+          <h4 data-i18n="qkH4a">Apa yang boleh dibuat</h4>
           <ul class="ticks" data-i18n="qkList1">
-            <li>Sebut harga dan invois dengan nombor automatik</li>
-            <li>Tukar sebut harga yang diterima jadi invois dengan satu klik</li>
-            <li>Jejak status Draf, Dihantar dan Dibayar, dan tanda invois yang lewat</li>
+            <li>Sebut harga dan invois dengan nombor siri automatik</li>
+            <li>Sebut harga diterima? Tukar jadi invois dengan satu klik</li>
+            <li>Pantau status Draf, Dihantar dan Dibayar, dan tandakan invois yang lewat</li>
             <li>Cetak atau simpan sebagai PDF yang kemas</li>
-            <li>Backup data anda. Tiada data keluar dari peranti anda.</li>
+            <li>Backup data sendiri. Tiada data keluar dari peranti anda.</li>
           </ul>
           <h4 data-i18n="qkH4b">Dibina dengan teliti</h4>
           <ul class="ticks" data-i18n="qkList2">
-            <li>Wang dikira dalam sen penuh, jadi jumlah tak pernah tersasar</li>
-            <li>Ujian automatik semak pengiraan dan import backup</li>
-            <li>Berfungsi di telefon dan komputer, mod cerah dan gelap</li>
+            <li>Wang dikira dalam sen penuh, jadi jumlah sentiasa tepat</li>
+            <li>Ujian automatik menyemak pengiraan dan import backup</li>
+            <li>Boleh guna di telefon dan komputer, dalam mod cerah dan gelap</li>
           </ul>
-          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span data-i18n="tagTests">Ujian automatik</span><span data-i18n="tagPrint">Sedia cetak</span></div>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span data-i18n="tagTests">Ujian automatik</span><span data-i18n="tagPrint">Sedia dicetak</span></div>
           <div class="actions">
             <a class="btn primary" href="quotekit/" data-i18n="qkTry">Cuba demo</a>
             <a class="btn quiet" href="#demo" data-i18n="qkWatch">▶ Tonton video</a>
@@ -227,13 +225,13 @@
             <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div>
             <img src="quotekit/preview.png" width="1280" height="860" loading="lazy" alt="QuoteKit: borang di kiri dan pratonton sebut harga di kanan, dengan data contoh">
           </a>
-          <p class="shot-note" data-i18n="shotNote">Gambar guna data contoh.</p>
+          <p class="shot-note" data-i18n="shotNote">Tangkapan skrin ini guna data contoh.</p>
         </div>
       </div>
 
       <div class="demo" id="demo">
         <h3 data-i18n="demoH">Tonton demo</h3>
-        <p data-i18n="demoP">Panduan ringkas: buat sebut harga, tukar jadi invois dan jejak bayaran.</p>
+        <p data-i18n="demoP">Panduan ringkas: buat sebut harga, tukar jadi invois dan pantau bayaran.</p>
         <div class="video">
           <iframe src="https://www.youtube-nocookie.com/embed/DR1CGdA4H6U" title="I Built a Free Quotation &amp; Invoice Maker for Small Businesses (QuoteKit)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
@@ -243,49 +241,49 @@
     <section id="pricing" aria-labelledby="pricing-h">
       <p class="label" data-i18n="priceLabel">Harga</p>
       <h2 id="pricing-h" data-i18n="priceH">Harga permulaan yang jelas</h2>
-      <p class="intro" data-i18n="priceIntro">Harga akhir bergantung pada apa yang anda perlukan. Ini anggaran untuk mula, supaya anda tahu bajet sebelum bertanya.</p>
+      <p class="intro" data-i18n="priceIntro">Harga sebenar bergantung pada keperluan anda. Ini harga permulaan, supaya anda dapat anggaran bajet sebelum bertanya.</p>
       <div class="grid">
         <article class="card">
           <h3 data-i18n="p1H">Landing page / laman web bisnes</h3>
           <p class="price" data-i18n="p1Price"><small>dari</small>RM 500</p>
-          <p data-i18n="p1P">Satu halaman yang terangkan bisnes anda, mesra telefon, dengan butang WhatsApp terus kepada anda.</p>
+          <p data-i18n="p1P">Satu halaman yang menerangkan bisnes anda, cantik dilihat di telefon, dengan butang WhatsApp terus kepada anda.</p>
         </article>
         <article class="card">
-          <h3 data-i18n="p2H">Tool custom</h3>
+          <h3 data-i18n="p2H">Tool khas</h3>
           <p class="price" data-i18n="p2Price"><small>dari</small>RM 1,500</p>
-          <p data-i18n="p2P">Sebut harga, kalkulator, borang tempahan atau dashboard: tool kecil yang jimatkan masa kerja berulang.</p>
+          <p data-i18n="p2P">Pembuat sebut harga, kalkulator, borang tempahan atau dashboard: tool kecil yang jimatkan masa untuk kerja yang sama berulang-ulang.</p>
         </article>
         <article class="card">
           <h3 data-i18n="p3H">Sistem C# / .NET</h3>
-          <p class="price" data-i18n="p3Price"><small>harga</small>Ikut skop</p>
-          <p data-i18n="p3P">Sistem dalaman, aplikasi desktop atau API untuk bisnes yang perlukan lebih daripada laman web.</p>
+          <p class="price" data-i18n="p3Price"><small>harga</small>Ikut skop kerja</p>
+          <p data-i18n="p3P">Sistem dalaman, aplikasi desktop atau API, untuk bisnes yang perlukan lebih daripada sekadar laman web.</p>
         </article>
         <article class="card offer">
           <span class="badge" data-i18n="offerBadge">Tawaran pelancaran</span>
           <h3 data-i18n="offerH">3 pelanggan pertama: diskaun 20%</h3>
-          <p data-i18n="offerP">Landing page <b>RM 400</b>, tool custom <b>dari RM 1,200</b>. Bila 3 slot penuh, harga kembali normal.</p>
-          <a class="btn wa sm" data-wa href="https://wa.me/60138017397" target="_blank" rel="noopener" data-i18n="offerBtn">Tempah slot di WhatsApp</a>
+          <p data-i18n="offerP">Landing page <b>RM 400</b>, tool khas <b>dari RM 1,200</b>. Selepas 3 slot ini penuh, harga kembali normal.</p>
+          <a class="btn wa sm" data-wa href="https://wa.me/60138017397" target="_blank" rel="noopener" data-i18n="offerBtn">Tempah slot melalui WhatsApp</a>
         </article>
       </div>
-      <p class="terms" data-i18n="terms"><strong>Cara bayaran:</strong> 50% deposit untuk mula, baki 50% bila siap dan anda berpuas hati.</p>
-      <p class="note" data-i18n="priceNote">Tak pasti apa yang anda perlukan? <a data-wa href="https://wa.me/60138017397" target="_blank" rel="noopener">WhatsApp saya</a> dan cerita tentang bisnes anda. Saya cadangkan langkah pertama yang ringkas.</p>
+      <p class="terms" data-i18n="terms"><strong>Cara bayaran:</strong> deposit 50% untuk mula kerja, baki 50% selepas siap dan anda berpuas hati.</p>
+      <p class="note" data-i18n="priceNote">Tak pasti apa yang anda perlukan? <a data-wa href="https://wa.me/60138017397" target="_blank" rel="noopener">Mesej saya di WhatsApp</a> dan ceritakan tentang bisnes anda. Saya akan cadangkan langkah pertama yang mudah.</p>
     </section>
 
     <section id="process" aria-labelledby="process-h">
       <p class="label" data-i18n="procLabel">Cara kerja</p>
-      <h2 id="process-h" data-i18n="procH">Dari idea sampai live</h2>
+      <h2 id="process-h" data-i18n="procH">Dari idea sampai siap dan live</h2>
       <div class="steps" data-i18n="steps">
-        <div class="step"><h3>Anda cerita apa yang perlu</h3><p>Bisnes anda, matlamat anda, dan contoh yang anda suka. Saya beri harga sebelum mula.</p></div>
-        <div class="step"><h3>Deposit, kemudian saya bina</h3><p>Selepas deposit 50%, saya bina versi pertama dengan pantas supaya anda nampak hasil awal.</p></div>
-        <div class="step"><h3>Semak dan baiki</h3><p>Saya uji sendiri, kemudian ubah ikut maklum balas anda.</p></div>
-        <div class="step"><h3>Go live</h3><p>Anda bayar baki, saya bantu terbitkan supaya pelanggan boleh guna.</p></div>
+        <div class="step"><h3>Ceritakan keperluan anda</h3><p>Bisnes anda, matlamat anda, dan contoh yang anda suka. Saya akan beri harga sebelum mula.</p></div>
+        <div class="step"><h3>Bayar deposit, saya mula bina</h3><p>Selepas deposit 50%, saya bina versi pertama dengan cepat supaya anda boleh nampak hasilnya awal.</p></div>
+        <div class="step"><h3>Semak dan baiki</h3><p>Saya uji sendiri dahulu, kemudian ubah suai ikut maklum balas anda.</p></div>
+        <div class="step"><h3>Siap dan live</h3><p>Anda bayar baki, dan saya bantu terbitkan supaya pelanggan boleh mula guna.</p></div>
       </div>
     </section>
 
     <section aria-labelledby="more-h" style="padding-top:8px">
       <p class="label" id="more-h" data-i18n="moreLabel">Projek kecil lain</p>
       <ul class="mini" data-i18n="mini">
-        <li><b>Skyline</b> · papan cuaca langsung. <a href="weather/">Demo ↗</a></li>
+        <li><b>Skyline</b> · papan pemuka cuaca. <a href="weather/">Demo ↗</a></li>
         <li><b>Notable</b> · app nota Markdown. <a href="notes/">Demo ↗</a></li>
         <li><b>Tomato</b> · pemasa fokus Pomodoro. <a href="tomato/">Demo ↗</a></li>
       </ul>
@@ -294,26 +292,26 @@
     <section id="about" aria-labelledby="about-h">
       <div class="about">
         <div>
-          <p class="label" data-i18n="aboutLabel">Tentang</p>
+          <p class="label" data-i18n="aboutLabel">Tentang saya</p>
           <h2 id="about-h" data-i18n="aboutH">Hai, saya Aiman</h2>
-          <p class="lead" data-i18n="aboutLead">Saya programmer dengan asas kukuh dalam C# / .NET, dan kini saya bina laman web serta tool untuk bisnes kecil. Saya guna tool AI untuk bergerak pantas, tapi saya sendiri semak kod, uji dan betulkan butiran.</p>
-          <p data-i18n="aboutP">Projek di halaman ini semuanya live dan kodnya terbuka, jadi anda boleh nilai kerja saya sebelum kita berbincang.</p>
+          <p class="lead" data-i18n="aboutLead">Saya programmer yang kuat dalam C# / .NET, dan kini membina laman web serta tool untuk bisnes kecil. Saya guna tool AI supaya kerja lebih pantas, tapi saya sendiri yang semak kod, uji dan baiki setiap butiran.</p>
+          <p data-i18n="aboutP">Semua projek di halaman ini boleh dicuba terus dan kodnya terbuka, jadi anda boleh menilai kerja saya sebelum kita berbual.</p>
         </div>
         <ul class="facts" data-i18n="facts">
           <li><b>Nama</b>Muhd Nur Aiman Bin Rahsid</li>
           <li><b>Peranan</b>Programmer · freelance vibecoder</li>
           <li><b>Kemahiran</b>C#, .NET, HTML, CSS, JavaScript, tool AI</li>
-          <li><b>Bukti</b>Projek live dengan kod terbuka</li>
+          <li><b>Bukti</b>Projek yang boleh dicuba, dengan kod terbuka</li>
         </ul>
       </div>
     </section>
 
     <section id="contact" aria-labelledby="contact-h" style="padding-bottom:24px">
       <div class="contact">
-        <h2 id="contact-h" data-i18n="contactH">Cerita tentang projek anda</h2>
-        <p data-i18n="contactP">Hantar mesej WhatsApp tentang bisnes anda dan apa yang anda perlukan. Beberapa baris pun cukup.</p>
+        <h2 id="contact-h" data-i18n="contactH">Ceritakan tentang projek anda</h2>
+        <p data-i18n="contactP">Hantar mesej WhatsApp tentang bisnes anda dan apa yang anda perlukan. Beberapa baris pun sudah cukup.</p>
         <div class="row">
-          <a class="btn wa" data-wa href="https://wa.me/60138017397" target="_blank" rel="noopener" data-i18n="contactWa">WhatsApp saya</a>
+          <a class="btn wa" data-wa href="https://wa.me/60138017397" target="_blank" rel="noopener" data-i18n="contactWa">Chat di WhatsApp</a>
           <a class="btn" href="mailto:aimanmanno@gmail.com?subject=Website%20project%20enquiry" data-i18n="contactMail">Emel</a>
           <a class="btn" href="https://www.linkedin.com/in/muhd-nur-aiman-b64a66128/" target="_blank" rel="noopener">LinkedIn ↗</a>
           <a class="btn" href="https://github.com/manorazali" target="_blank" rel="noopener">GitHub ↗</a>
@@ -328,7 +326,7 @@
 <div class="wrap">
   <footer>
     <span>© <span id="yr">2026</span> Muhd Nur Aiman Bin Rahsid</span>
-    <span data-i18n="footer">Dibina dengan AI dan disemak sendiri · Dihoskan di GitHub Pages</span>
+    <span data-i18n="footer">Dibina dengan bantuan AI dan disemak sendiri · Dihoskan di GitHub Pages</span>
   </footer>
 </div>
 
@@ -390,7 +388,7 @@
   };
   var TITLE = { ms: document.title, en: 'Muhd Nur Aiman — Websites & web tools for small businesses' };
   var WA_TEXT = {
-    ms: 'Hai Aiman, saya nampak portfolio anda. Saya berminat nak buat laman web / tool untuk bisnes saya.',
+    ms: 'Hai Aiman, saya tengok portfolio Aiman. Saya berminat nak buat laman web / tool untuk bisnes saya. Boleh kita bincang?',
     en: 'Hi Aiman, I saw your portfolio. I am interested in a website / tool for my business.'
   };
 
