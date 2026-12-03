@@ -2,31 +2,65 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>QuoteKit — Quotations & Invoices</title>
-<meta name="description" content="QuoteKit: create quotations and invoices, convert a quote to an invoice, track what is paid and print a clean PDF. Your data stays in your browser.">
-<meta name="theme-color" content="#eef3fb">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='5' y='3' width='22' height='26' rx='4' fill='%232563eb'/%3E%3Crect x='10' y='9' width='12' height='3' rx='1.5' fill='white'/%3E%3Crect x='10' y='15' width='12' height='2.5' rx='1.2' fill='white' opacity='.7'/%3E%3Crect x='10' y='21' width='8' height='2.5' rx='1.2' fill='white' opacity='.7'/%3E%3C/svg%3E">
+<meta name="description" content="QuoteKit: create quotations and invoices, convert a quote to an invoice, track what is paid and print a clean PDF. No account needed: your data stays in your browser.">
+<meta name="theme-color" content="#f3f6fc">
+<script>
+  /* Apply the saved light/dark choice before the page paints, so there is no flash. Stored in this browser (UI preference only). */
+  (function () {
+    try {
+      var t = localStorage.getItem('qk-theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    } catch (e) { /* storage blocked: follow the system setting */ }
+  })();
+</script>
+<!-- Logo: browser tab icon, iPhone/iPad Home Screen icon (180x180, opaque square), Android install icons -->
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="QuoteKit">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="app-head no-print">
-  <a class="brand" href="#/">QuoteKit<span>.</span></a>
-  <nav aria-label="Main">
-    <a href="#/" id="nav-docs">Documents</a>
-    <a href="#/settings" id="nav-settings">Settings</a>
-  </nav>
-  <a class="back" href="../">← Back to portfolio</a>
+<header class="app-bar no-print">
+  <div class="app-head">
+    <a class="brand" href="#/" aria-label="QuoteKit, all documents">
+      <img class="brand-mark" src="icons/icon.svg" alt="" width="32" height="32">
+      <span class="brand-name">QuoteKit<span>.</span><sup class="tm" aria-label="trademark">&trade;</sup></span>
+    </a>
+    <nav aria-label="Main" id="main-nav" hidden>
+      <a href="#/" id="nav-docs">Documents</a>
+      <a href="#/settings" id="nav-settings">Settings</a>
+    </nav>
+    <div class="head-right">
+      <span class="save-state" id="save-state" role="status" aria-live="polite"></span>
+      <button class="icon-btn plain" type="button" id="theme-toggle" aria-label="Theme"></button>
+      <a class="btn sm ghost back-link" href="../" aria-label="Back to portfolio">← <span class="lbl">Portfolio</span></a>
+    </div>
+  </div>
 </header>
 
-<main id="app" tabindex="-1"></main>
+<main id="app" tabindex="-1">
+  <div class="skeleton" aria-label="Loading" role="status">
+    <div class="sk sk-title"></div>
+    <div class="sk-grid"><div class="sk sk-card"></div><div class="sk sk-card"></div><div class="sk sk-card"></div></div>
+    <div class="sk sk-row"></div><div class="sk sk-row"></div><div class="sk sk-row"></div>
+  </div>
+</main>
 <div class="toast no-print" id="toast" role="status" aria-live="polite"></div>
 <noscript><p style="padding:20px">QuoteKit needs JavaScript to run.</p></noscript>
 
 <script src="lib/calc.js"></script>
+<script src="lib/localapi.js"></script>
+<script src="lib/pdf.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
